@@ -1,0 +1,6 @@
+Problem: Dylan Asdale (registered nurse turned AI author, founder of Asdale Dynamics LLC) keeps his reading notes in scattered local Markdown files across notes/, drafts/, and articles/. When writing his next beginner manual or building an MCP server he needs to find everything he read about "local LLM setup," but those notes are split across notes/ai-tools.md, drafts/local-llm.md, and articles/publishing.md, with no unified status (to-read/reading/read) and no way for an AI assistant to see the list as context.
+Who: Dylan Asdale and other solo authors, small-business owners, and AI educators who keep reading notes in local Markdown files and want AI assistants to use that list as context.
+Today: They grep or manually open files, which hurts because there is no unified status field, no notes summary, and no structured context an AI assistant can query — so relevant reading stays buried.
+Alternatives: Obsidian (heavy, GUI-first, not MCP-exposable) and a raw grep/ripgrep script (no structured data, no AI-assistant context). Both lack MCP exposure for AI assistants.
+Why this wins: A tiny local-first MCP server that parses local Markdown files, exposes the reading list (books, articles, status, notes) as context to AI assistants via stdio, with automated tests for list parsing. No keys, no network, MIT licensed.
+VERDICT: BUILD
